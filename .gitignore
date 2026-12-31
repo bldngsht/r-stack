@@ -1,0 +1,15 @@
+# Type definitions that appear when a mod is loaded from its folder
+**/.claude-plugin/types/
+
+# Operating system and editor leftovers
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.log
+node_modules/
+
+# Never commit a real .env next to the examples
+.env
+.env.*
+!.env.example

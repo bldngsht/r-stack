@@ -1,0 +1,9 @@
+# Your own lists: copied from the *.example.txt files and edited for this machine.
+keep.txt
+worktree-keep.txt
+worktree-roots.txt
+
+# What --apply runs did.
+log/
+
+node_modules/

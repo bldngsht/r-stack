@@ -1,0 +1,22 @@
+# Keep list for dev-server-sweep: a server that matches a line here is never stopped and never reported.
+# Copy this file to keep.txt beside sweep.mjs and edit it. `--apply` refuses to run without keep.txt;
+# a dry run works without it.
+#
+# One entry per line: a port number, or a piece of a command line. Case does not matter, and / and \ are the same.
+# A piece is looked for in the listening process and in the launcher processes above it (npm, `cmd /c`, npx).
+# Everything after a # is a comment.
+#
+# Built into sweep.mjs, not listed here:
+#   - programs installed under C:\Program Files, C:\Windows or AppData\Local\Programs
+#     (for node, bun, deno and python the script's path counts, not the runtime's);
+#   - Windows services (session 0);
+#   - a server whose launcher is a direct child of claude.exe other than a tool-call shell
+#     (an MCP server or plugin of that session).
+#
+# Examples; remove the leading # to use one.
+
+# A local documentation server you always want up, by its port:
+# 8080
+
+# A tool you run from its own folder, by a piece of its path:
+# my-tools\notes-server\server.js

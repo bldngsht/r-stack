@@ -1,0 +1,34 @@
+{
+  "name": "safe-delete",
+  "version": "0.2.0",
+  "author": { "name": "bldngsht" },
+  "license": "MIT",
+  "description": "Windows: deletes Claude runs through Bash or PowerShell move to a holding folder with a receipt instead; /undo-delete puts the last batch back. Once a day the folder drops batches older than retentionDays, then the oldest until under holdingCapMb; /undo-delete purge all|cap|<batch> does it on demand. Compiler output (a cargo target folder, or a path inside one) is not held: it is deleted for good",
+  "keywords": ["delete", "undo", "safety", "windows", "mod"],
+  "userConfig": {
+    "holdingFolder": {
+      "type": "string",
+      "title": "Holding folder",
+      "description": "Where moved files and the receipts are kept. Empty: .claude\\safe-delete in your home folder. A relative path is read from your home folder; ~ is your home folder.",
+      "default": ""
+    },
+    "retentionDays": {
+      "type": "number",
+      "title": "Keep batches for (days)",
+      "description": "Once a day at session start, batches older than this are deleted for good. The newest batch is always kept.",
+      "default": 8
+    },
+    "holdingCapMb": {
+      "type": "number",
+      "title": "Holding folder cap (MB)",
+      "description": "After the age rule, the oldest batches are deleted for good until the holding folder is under this size. The newest batch is always kept.",
+      "default": 2048
+    },
+    "receiptDays": {
+      "type": "number",
+      "title": "Keep receipts for (days)",
+      "description": "Each time the receipts file is written, receipts older than this are dropped. Receipts are the only history of what was deleted.",
+      "default": 90
+    }
+  }
+}

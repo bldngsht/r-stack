@@ -1,0 +1,32 @@
+{
+  "name": "ship-scrub",
+  "version": "0.1.0",
+  "description": "Fails a build when files about to ship carry traces of how they were built: local paths, private hosts, AI tool notes, emails, source map paths, tracker ids and your own private terms.",
+  "type": "module",
+  "bin": {
+    "ship-scrub": "bin/ship-scrub.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "ship-scrub.config.example.json"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cli",
+    "lint",
+    "privacy",
+    "leak",
+    "pre-push",
+    "ci",
+    "source-maps",
+    "ai"
+  ],
+  "license": "MIT"
+}

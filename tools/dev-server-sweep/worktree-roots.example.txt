@@ -1,0 +1,8 @@
+# Folders the stale worktree pass searches for git repositories, three levels deep.
+# Copy this file to worktree-roots.txt beside sweep.mjs and edit it. Without any root (from this file or
+# --worktree-root) the worktree pass does nothing.
+#
+# One full folder path per line. Everything after a # is a comment.
+#
+# Example; remove the leading # to use it.
+# D:\code

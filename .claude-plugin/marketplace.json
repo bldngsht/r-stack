@@ -1,0 +1,37 @@
+{
+  "name": "r-stack",
+  "owner": { "name": "bldngsht" },
+  "metadata": {
+    "description": "Skills, guards and small workflow tools for coding agents, each installable on its own."
+  },
+  "plugins": [
+    {
+      "name": "secrets-guard",
+      "source": "./guards/agent-guard-mods/secrets-guard",
+      "description": "Stops Claude opening .env and key files, stops commands that would print them, masks keys in tool output, and offers env_list and env_set to work with .env by key name",
+      "license": "MIT"
+    },
+    {
+      "name": "safe-delete",
+      "source": "./guards/safe-delete",
+      "description": "Windows: deletes Claude types move to a holding folder with a receipt instead; /undo-delete puts the last batch back",
+      "license": "MIT"
+    },
+    {
+      "name": "two-layers",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/two-layers"],
+      "description": "Runs a project as two Claude Code sessions: one you talk to, one that does the work, so nothing that needs you gets buried",
+      "license": "MIT"
+    },
+    {
+      "name": "motion-probe",
+      "source": "./",
+      "strict": false,
+      "skills": ["./skills/motion-probe"],
+      "description": "Reads a reference video frame by frame and measures how an element moves: start, end, duration, distance and the closest easing curve",
+      "license": "MIT"
+    }
+  ]
+}

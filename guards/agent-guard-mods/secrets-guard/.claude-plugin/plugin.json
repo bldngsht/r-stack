@@ -1,0 +1,7 @@
+{
+  "name": "secrets-guard",
+  "version": "0.1.0",
+  "author": { "name": "bldngsht" },
+  "license": "MIT",
+  "description": "Keeps keys out of the conversation: Claude cannot open or print secret files, keys in tool output are masked, and .env is handled by key name through env_list and env_set."
+}

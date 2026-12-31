@@ -1,0 +1,20 @@
+{
+  "rules": {
+    "emails": true,
+    "tracker-ids": { "pattern": "\\bPROJ-\\d+\\b" }
+  },
+  "terms": [
+    "bluefinch",
+    { "regex": "project[- ]?falcon" }
+  ],
+  "placeholderNames": ["your-name"],
+  "allow": [
+    { "path": "test/**", "reason": "The tests plant one trace of each kind on purpose." },
+    { "path": "src/rules/**", "reason": "The rules hold the patterns themselves and a sample trace each for --list-rules." },
+    { "text": "contact@your-company.com", "rule": "emails", "reason": "The public contact address may appear on any page." },
+    { "path": "README.md", "text": "C:\\\\Users\\\\dana\\\\projects\\\\site\\\\assets", "reason": "Sample output: the home path the example reports." },
+    { "path": "README.md", "text": "dana@mailbox.dev", "reason": "Sample output: the address the example reports." },
+    { "path": "README.md", "text": "PROJ-42", "reason": "Sample output: the tracker id the example reports." },
+    { "path": "README.md", "text": "bluefinch", "reason": "Sample output and sample config: the private term the example uses." }
+  ]
+}

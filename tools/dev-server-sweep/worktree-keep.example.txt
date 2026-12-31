@@ -1,0 +1,14 @@
+# Keep list for the stale worktree pass: a linked git worktree that matches a line here is never removed.
+# Copy this file to worktree-keep.txt beside sweep.mjs and edit it. With --apply the worktree pass is skipped
+# while worktree-keep.txt is missing, even when it would list nothing.
+#
+# One entry per line: a full worktree path, or a piece of its path or branch name.
+# Case does not matter, and / and \ are the same. Everything after a # is a comment.
+#
+# Examples; remove the leading # to use one.
+
+# A worktree another project reads files from:
+# D:\code\shared-assets-worktree
+
+# Every worktree on a long-lived release branch:
+# release/
